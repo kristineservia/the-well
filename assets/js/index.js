@@ -17,6 +17,14 @@ function router() {
     renderHomeView();
   }
 
+  if (route === "#/about") {
+    console.log("'About' route activated!");
+  }
+
+  if (route === "#/login") {
+    console.log("'Login' route activated!");
+  }
+
   if (route === "#/gallery") {
     document.querySelector("#gallery__home-view").hidden = true;
     console.log("'Gallery' route activated!");
@@ -26,15 +34,12 @@ function router() {
     console.log("'Create' route activated!");
   }
 
-  if (route === "#/about") {
-    console.log("'About' route activated!");
-  }
-
   if (
     route !== "#/home" &&
+    route !== "#/about" &&
+    route !== "#/login" &&
     route !== "#/gallery" &&
-    route !== "#/create-new-set" &&
-    route !== "#/about"
+    route !== "#/create-new-set"
   ) {
     window.location.hash = "#/home";
   }
