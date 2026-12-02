@@ -10,6 +10,10 @@
     align-items: center;
   }
 
+  .nav__link {
+    font-size: 14px;
+  }
+
   .gallery__cards {
     grid-template-columns: 1fr;
   }
