@@ -14,6 +14,7 @@ function router() {
 
   if (route === "#/home") {
     document.querySelector("#gallery__home-view").hidden = false;
+    document.querySelector("#gallery__login-view").hidden = true;
     renderHomeView();
   }
 
@@ -22,6 +23,8 @@ function router() {
   }
 
   if (route === "#/login") {
+    document.querySelector("#gallery__home-view").hidden = true;
+    document.querySelector("#gallery__login-view").hidden = false;
     console.log("'Login' route activated!");
   }
 
