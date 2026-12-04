@@ -19,11 +19,15 @@ function router() {
   }
 
   if (route === "#/about") {
+    document.querySelector("#gallery__home-view").hidden = true;
+    document.querySelector("#gallery__about-view").hidden = false;
+    document.querySelector("#gallery__login-view").hidden = true;
     console.log("'About' route activated!");
   }
 
   if (route === "#/login") {
     document.querySelector("#gallery__home-view").hidden = true;
+    document.querySelector("#gallery__about-view").hidden = true;
     document.querySelector("#gallery__login-view").hidden = false;
     console.log("'Login' route activated!");
   }
