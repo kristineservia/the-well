@@ -14,6 +14,7 @@ function router() {
 
   if (route === "#/home") {
     document.querySelector("#gallery__home-view").hidden = false;
+    document.querySelector("#gallery__about-view").hidden = true;
     document.querySelector("#gallery__login-view").hidden = true;
     renderHomeView();
   }
