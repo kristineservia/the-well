@@ -16,6 +16,7 @@ function router() {
     document.querySelector("#gallery__home-view").hidden = false;
     document.querySelector("#gallery__about-view").hidden = true;
     document.querySelector("#gallery__login-view").hidden = true;
+    document.querySelector("#gallery__gallery-view").hidden = true;
     renderHomeView();
   }
 
@@ -23,6 +24,7 @@ function router() {
     document.querySelector("#gallery__home-view").hidden = true;
     document.querySelector("#gallery__about-view").hidden = false;
     document.querySelector("#gallery__login-view").hidden = true;
+    document.querySelector("#gallery__gallery-view").hidden = true;
     console.log("'About' route activated!");
   }
 
@@ -30,11 +32,15 @@ function router() {
     document.querySelector("#gallery__home-view").hidden = true;
     document.querySelector("#gallery__about-view").hidden = true;
     document.querySelector("#gallery__login-view").hidden = false;
+    document.querySelector("#gallery__gallery-view").hidden = true;
     console.log("'Login' route activated!");
   }
 
   if (route === "#/gallery") {
     document.querySelector("#gallery__home-view").hidden = true;
+    document.querySelector("#gallery__about-view").hidden = true;
+    document.querySelector("#gallery__login-view").hidden = true;
+    document.querySelector("#gallery__gallery-view").hidden = false;
     console.log("'Gallery' route activated!");
   }
 
