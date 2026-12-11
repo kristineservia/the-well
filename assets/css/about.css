@@ -1,1 +1,7 @@
 /* ABOUT BLOCK */
+
+.about {
+  /* This property ensures that padding and borders are
+     included within the element's specified width and height. */
+  box-sizing: border-box;
+}
