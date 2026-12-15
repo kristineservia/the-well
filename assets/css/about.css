@@ -5,3 +5,8 @@
      included within the element's specified width and height. */
   box-sizing: border-box;
 }
+
+.about__title {
+  text-align: left;
+  margin-bottom: 24px;
+}
